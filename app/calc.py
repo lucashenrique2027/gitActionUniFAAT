@@ -3,4 +3,7 @@ def soma(a, b):
     return a + b  # Correção
 
 def multiplica(a, b):
-    return a * b
+    return a * b    
+
+def multiplica(a, b):
+    return a / b
